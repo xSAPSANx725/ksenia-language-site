@@ -105,6 +105,9 @@ em { color: var(--coral); font-style: normal; }
 .format-card--club:hover { background: var(--green-dark); }
 .format-card__number { font-family: var(--display); font-size: 14px; }
 .format-card__tag { margin-bottom: 9px; color: var(--coral); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.format-card__status { display: inline-flex; margin-bottom: 12px; padding: 6px 10px; border-radius: 999px; background: var(--lime); color: var(--green-dark) !important; font-size: 11px !important; font-weight: 800; letter-spacing: .02em; }
+.format-card--group { background: rgba(217, 237, 114, .14); }
+.format-card--group:hover { background: var(--paper); }
 .format-card__body h3 { max-width: 650px; margin-bottom: 12px; font-size: 27px; }
 .format-card__body > p { max-width: 650px; color: var(--muted); }
 .format-card--club .format-card__body > p { color: rgba(255,255,255,.72); }
